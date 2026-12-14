@@ -1,7 +1,7 @@
 ### Week 10 Hands-On Assignment Submission
 
 - **Live Demo URL:** N/A - Local Docker Compose Strangler Topology
-- **GitHub Repository:** [Paste your Week 10 repository URL]
+- **GitHub Repository:** [Elenimulu789/week10-repo](https://github.com/Elenimulu789/week10-repo)
 - **Video Demonstration:** [Paste your public or unlisted video URL]
 
 #### Video Timestamps
