@@ -1,0 +1,5 @@
+{
+  "users": [{"id": 41, "displayName": "Sample Customer"}],
+  "orders": [{"orderNo": "ORD-1042", "status": "Processing"}],
+  "stock_rows": [{"stock_code": "TEA-101", "qty": 24}, {"stock_code": "MUG-205", "qty": 8}]
+}

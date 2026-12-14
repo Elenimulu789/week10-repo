@@ -1,0 +1,37 @@
+:root{font-family:system-ui,sans-serif;color:#1c2c24;background:#f3f3e9;--green:#114734;--line:#d7dccd}
+*{box-sizing:border-box}
+body{margin:0}
+.wrap{max-width:1080px;margin:auto;padding-inline:clamp(16px,5vw,52px)}
+header{background:#122f26;color:#fff}
+.brand{min-height:62px;display:flex;align-items:center;gap:12px;font-weight:750}
+.mark{border-radius:7px;background:#d7ec8d;color:#203b24;width:30px;height:30px;display:grid;place-items:center}
+.divider{height:20px;border-left:1px solid #6c8573}
+.context{font-weight:450;color:#e5ecdf}
+.hero{padding-block:clamp(30px,8vw,72px) 34px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2rem,7vw,4.4rem);letter-spacing:-.07em;line-height:1.03;margin-block:10px}
+.eyebrow{font-size:.75rem;letter-spacing:.14em;font-weight:800;color:var(--green)}
+.hero>p:not(.eyebrow){color:#43554a;line-height:1.5}
+.origin{margin-top:17px;color:#43554a;font-size:.9rem;overflow-wrap:anywhere}
+.origin code{display:inline-block;margin-left:5px;color:#173c2d}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+h2{font-size:1.2rem}
+button{font:inherit;font-size:.88rem;border:1px solid var(--green);border-radius:8px;background:var(--green);color:#fff;font-weight:700;padding:10px 13px;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+button:focus-visible,pre:focus-visible{outline:3px solid #738d30;outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card,.responses{background:#fffef9;border:1px solid var(--line);border-radius:12px;padding:18px}
+.detail{font-size:.84rem;color:#526454}
+.card h3{font-size:1.5rem;margin-block:3px}
+.card code{font-size:.89rem}
+.result{margin:16px 0 11px;min-height:27px;font-size:.81rem}
+.tag{display:inline-block;background:#edf0e7;padding:5px 7px;border-radius:5px;font-weight:750}
+.tag.modern{background:#d9eea1;color:#213a17}
+.tag.legacy{background:#ece2c9;color:#48390e}
+.tag.failed{background:#f8dcd8;color:#7b2921}
+.card button{background:#fffef9;color:var(--green)}
+.responses{margin:16px 0 35px}
+#meta{margin-top:8px;color:#43554a}
+pre{margin-bottom:0;white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f2e9;border-radius:6px;padding:12px}
+pre:empty{display:none}
+@media(max-width:680px){.grid{grid-template-columns:1fr}}

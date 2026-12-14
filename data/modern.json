@@ -1,0 +1,4 @@
+{
+  "items": [{"sku": "TEA-101", "available": 24}, {"sku": "MUG-205", "available": 8}],
+  "snapshot_version": "demo-001"
+}

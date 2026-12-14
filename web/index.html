@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fieldstock · Migration Console</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap brand"><span class="mark" aria-hidden="true">F</span> Fieldstock <span class="divider"></span> <span class="context">Migration console</span></div></header>
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">STRANGLER FIG PROTOTYPE</p>
+    <h1>One gateway. Three routes.</h1>
+    <p>Watch inventory move to its own service while users and orders stay on the legacy monolith.</p>
+    <div class="origin">Gateway origin <code id="origin"></code></div>
+  </section>
+  <section aria-labelledby="probes">
+    <div class="toolbar"><h2 id="probes">Route probes</h2><button id="all" type="button">Run all probes</button></div>
+    <div class="grid" id="cards"></div>
+  </section>
+  <section class="responses" aria-labelledby="response-heading">
+    <h2 id="response-heading">Last response</h2>
+    <p id="meta" role="status">Run a probe to inspect the response body.</p>
+    <pre id="payload" tabindex="0"></pre>
+  </section>
+</main>
+</body>
+</html>
